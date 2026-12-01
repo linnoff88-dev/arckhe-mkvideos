@@ -1,4 +1,4 @@
-[![arckhe-mkvideos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mkvideos/)
+[![arckhe-mkvideos — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html)
 
 # mkvideos
 
@@ -19,10 +19,10 @@ Repo: https://github.com/linnoff88-dev/arckhe-mkvideos · Guia: https://linnoff8
 |---|---|---|
 | Foto ou imagem estática virar filme, com câmera de verdade (parallax 2.5D, grain, LUT) | [pixflow](https://github.com/linnoff88-dev/pixflow) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/pixflow/) | `zoompan` do mkvideos |
 | Imagens prontas + narração virarem filme montado, sem IA de vídeo | [diretor-animacao](https://github.com/linnoff88-dev/diretor-animacao) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/diretor-animacao-guia/) | `gen-*` + `render-*` |
-| Vídeo explicativo 16:9 com o avatar do Nei, ilustrações e legenda | [explicavideos](https://github.com/linnoff88-dev/explicavideos) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/) | DarkStory / institucional |
-| Explicativo 16:9 sem rosto e sem avatar: voz local e prints reais | [video-sem-rosto](https://github.com/linnoff88-dev/video-sem-rosto) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/) | — |
-| Reel viral 9:16 com gatilhos e acabamento de telejornal | [r7ex](https://github.com/linnoff88-dev/r7ex) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/) | CriaProf-CTA, GERTRAN |
-| Short provocativo de cards com a voz do Nei | [cardshorts](https://github.com/linnoff88-dev/cardshorts) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/) | Paired/Decades |
+| Vídeo explicativo 16:9 com o avatar do Nei, ilustrações e legenda | [explicavideos](https://github.com/linnoff88-dev/explicavideos) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | DarkStory / institucional |
+| Explicativo 16:9 sem rosto e sem avatar: voz local e prints reais | [video-sem-rosto](https://github.com/linnoff88-dev/video-sem-rosto) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | — |
+| Reel viral 9:16 com gatilhos e acabamento de telejornal | [r7ex](https://github.com/linnoff88-dev/r7ex) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | CriaProf-CTA, GERTRAN |
+| Short provocativo de cards com a voz do Nei | [cardshorts](https://github.com/linnoff88-dev/cardshorts) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | Paired/Decades |
 
 O que mudou desde o mkvideos:
 
