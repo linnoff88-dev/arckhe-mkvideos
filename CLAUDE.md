@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 **mkVIDEOS** — standalone video factory: still images + cARCKHÉtic motion via ffmpeg `zoompan`. Generators (`gen-*.js`) drive the full pipeline (image gen + render); renderers (`render-*.js`) are pure ffmpeg recipes that turn an existing image set + shot plan into mp4.
 
-CommonJS Node 18+, no build step. Single runtime dep: `dotenv`. Everything else is stdlib + shelling out to `ffmpeg`. Repo: https://github.com/linnoff88-dev/mkvideos.
+CommonJS Node 18+, no build step. Single runtime dep: `dotenv`. Everything else is stdlib + shelling out to `ffmpeg`. Repo: https://github.com/linnoff88-dev/arckhe-mkvideos.
 
 ## Versioning rule
 

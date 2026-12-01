@@ -7,7 +7,7 @@
   "main": "render-storytree-v2.js",
   "repository": {
     "type": "git",
-    "url": "https://github.com/linnoff88-dev/mkvideos.git"
+    "url": "https://github.com/linnoff88-dev/arckhe-mkvideos.git"
   },
   "scripts": {
     "ui": "node ui/server.js",
