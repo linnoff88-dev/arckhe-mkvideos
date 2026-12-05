@@ -2,7 +2,7 @@
 
 # mkvideos
 
-Factory standalone de vídeos com imagens estáticas + motion carckhetográfico.
+Factory standalone de vídeos com imagens estáticas + motion cinematográfico.
 
 Geradores (`gen-*.js`) e renderizadores (`render-*.js`) que produzem reels e vídeos
 narrativos a partir de imagens IA + ffmpeg `zoompan` + faixa de áudio.
@@ -17,12 +17,12 @@ Repo: https://github.com/linnoff88-dev/arckhe-mkvideos · Guia: https://linnoff8
 
 | Se você quer… | Use hoje | No lugar de |
 |---|---|---|
-| Foto ou imagem estática virar filme, com câmera de verdade (parallax 2.5D, grain, LUT) | [pixflow](https://github.com/linnoff88-dev/pixflow) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/pixflow/) | `zoompan` do mkvideos |
-| Imagens prontas + narração virarem filme montado, sem IA de vídeo | [diretor-animacao](https://github.com/linnoff88-dev/diretor-animacao) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/diretor-animacao-guia/) | `gen-*` + `render-*` |
-| Vídeo explicativo 16:9 com o avatar do Nei, ilustrações e legenda | [explicavideos](https://github.com/linnoff88-dev/explicavideos) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | DarkStory / institucional |
-| Explicativo 16:9 sem rosto e sem avatar: voz local e prints reais | [video-sem-rosto](https://github.com/linnoff88-dev/video-sem-rosto) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | — |
-| Reel viral 9:16 com gatilhos e acabamento de telejornal | [r7ex](https://github.com/linnoff88-dev/r7ex) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | CriaProf-CTA, GERTRAN |
-| Short provocativo de cards com a voz do Nei | [cardshorts](https://github.com/linnoff88-dev/cardshorts) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | Paired/Decades |
+| Foto ou imagem estática virar filme, com câmera de verdade (parallax 2.5D, grain, LUT) | [pixflow](https://github.com/linnoff88-dev/arckhe-pixflow) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/) | `zoompan` do mkvideos |
+| Imagens prontas + narração virarem filme montado, sem IA de vídeo | [diretor-animacao](https://github.com/linnoff88-dev/arckhe-diretor-animacao) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/) | `gen-*` + `render-*` |
+| Vídeo explicativo 16:9 com o avatar do Nei, ilustrações e legenda | [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | DarkStory / institucional |
+| Explicativo 16:9 sem rosto e sem avatar: voz local e prints reais | [video-sem-rosto](https://github.com/linnoff88-dev/arckhe-video-sem-rosto) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | — |
+| Reel viral 9:16 com gatilhos e acabamento de telejornal | [r7ex](https://github.com/linnoff88-dev/arckhe-r7ex) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | CriaProf-CTA, GERTRAN |
+| Short provocativo de cards com a voz do Nei | [cardshorts](https://github.com/linnoff88-dev/arckhe-cardshorts) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | Paired/Decades |
 
 O que mudou desde o mkvideos:
 
@@ -53,7 +53,7 @@ O que mudou desde o mkvideos:
 | **CriaProf Comic A** | `gen-criaprof-comic-A.js` | `render-criaprof-comic-A-cta-916.js` | estilo Calvin & Hobbes |
 | **GERTRAN** | `gen-gertran-nostalgia.js` | `render-gertran.js` | reels 31s público 35+ |
 | **Paired/Decades/Artifacts** | `gen-extra.js` | `render-extra.js` | reels 31s timeline |
-| **DarkStory** (V1/V2/V2.5) | `gen-darkstory.js` / `gen-darkstory-carckhetic.js` | `render-darkstory*.js` | vídeo longo dark + Aronofsky montage |
+| **DarkStory** (V1/V2/V2.5) | `gen-darkstory.js` / `gen-darkstory-cinematic.js` | `render-darkstory*.js` | vídeo longo dark + Aronofsky montage |
 | **ARCKHÉ AI institucional** | `gen-eu-vi-o-futuro.js` / `gen-antes-do-futuro.js` | `render-eu-vi-o-futuro.js` / `render-antes-do-futuro.js` | 1:1 60s autoral |
 
 ## Dependências externas (não vivem aqui)

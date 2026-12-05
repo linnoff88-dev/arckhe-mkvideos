@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-**mkVIDEOS** — standalone video factory: still images + cARCKHÉtic motion via ffmpeg `zoompan`. Generators (`gen-*.js`) drive the full pipeline (image gen + render); renderers (`render-*.js`) are pure ffmpeg recipes that turn an existing image set + shot plan into mp4.
+**mkVIDEOS** — standalone video factory: still images + cinematic motion via ffmpeg `zoompan`. Generators (`gen-*.js`) drive the full pipeline (image gen + render); renderers (`render-*.js`) are pure ffmpeg recipes that turn an existing image set + shot plan into mp4.
 
 CommonJS Node 18+, no build step. Single runtime dep: `dotenv`. Everything else is stdlib + shelling out to `ffmpeg`. Repo: https://github.com/linnoff88-dev/arckhe-mkvideos.
 
@@ -26,7 +26,7 @@ npm run ui                    # read-only campaign browser on :5178 (MKVIDEOS_UI
 npm run happy                 # gen-storytree-happy.js — full E2E demo
 npm run criaprof              # gen-criaprof.js
 npm run gertran               # gen-gertran-nostalgia.js
-npm run darkstory:v2          # render-darkstory-cARCKHÉtic-v2.js
+npm run darkstory:v2          # render-darkstory-cinematic-v2.js
 
 node render-storytree-v2.js   # render only — needs imgs already in output/videos/...
 node gen-<template>.js        # gen → image gen + render in one shot
@@ -57,7 +57,7 @@ Renderers are not parameterized via CLI flags — to retarget to a different ima
 
 ### `lib/storytree-*` — the v2 motion engine
 
-The current architecture (`render-storytree-v2.js`, `render-darkstory-cARCKHÉtic-v2.js`, `gen-storytree-happy.js`) is built on five composable modules. Older renderers (`render-darkstory.js`, `render-storytree-poc.js`, etc.) use the simpler `lib/camera-moves.js` and are kept as references — don't extend them, port to v2 instead.
+The current architecture (`render-storytree-v2.js`, `render-darkstory-cinematic-v2.js`, `gen-storytree-happy.js`) is built on five composable modules. Older renderers (`render-darkstory.js`, `render-storytree-poc.js`, etc.) use the simpler `lib/camera-moves.js` and are kept as references — don't extend them, port to v2 instead.
 
 | Module | Responsibility |
 |---|---|

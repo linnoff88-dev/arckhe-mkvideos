@@ -51,51 +51,51 @@ const FORMAT = 'storytelling';
 const SCENES = [
   {
     id: 'i01',
-    prompt: 'cARCKHÉtic vertical 9:16, soft warm morning light streaming through bedroom window, sun rays on white sheets, peaceful empty room, golden hour, photorealistic, shallow depth of field',
+    prompt: 'cinematic vertical 9:16, soft warm morning light streaming through bedroom window, sun rays on white sheets, peaceful empty room, golden hour, photorealistic, shallow depth of field',
   },
   {
     id: 'i02',
-    prompt: 'cARCKHÉtic close-up portrait of a young man in his 30s looking out a window with thoughtful hopeful expression, soft morning light on his face, gentle smile starting to form, photorealistic',
+    prompt: 'cinematic close-up portrait of a young man in his 30s looking out a window with thoughtful hopeful expression, soft morning light on his face, gentle smile starting to form, photorealistic',
   },
   {
     id: 'i03',
-    prompt: 'cARCKHÉtic wide shot of a quiet residential street at sunrise, trees lining sidewalks, morning mist, warm orange light, empty calm street, suburban neighborhood, photorealistic',
+    prompt: 'cinematic wide shot of a quiet residential street at sunrise, trees lining sidewalks, morning mist, warm orange light, empty calm street, suburban neighborhood, photorealistic',
   },
   {
     id: 'i04',
-    prompt: 'cARCKHÉtic wide shot of a small mixed-breed brown and white street dog sitting alone on a sidewalk, looking expectantly, morning sunlight, urban park background, soft focus, photorealistic',
+    prompt: 'cinematic wide shot of a small mixed-breed brown and white street dog sitting alone on a sidewalk, looking expectantly, morning sunlight, urban park background, soft focus, photorealistic',
   },
   {
     id: 'i05',
-    prompt: 'cARCKHÉtic close-up of a friendly mixed-breed dog face with soft brown eyes looking directly at camera, hopeful expression, warm morning light, photorealistic, shallow depth of field',
+    prompt: 'cinematic close-up of a friendly mixed-breed dog face with soft brown eyes looking directly at camera, hopeful expression, warm morning light, photorealistic, shallow depth of field',
   },
   {
     id: 'i06',
-    prompt: 'cARCKHÉtic shot of a young man crouched down petting a happy street dog on a sunny sidewalk, both smiling, warm morning light, joyful moment, photorealistic',
+    prompt: 'cinematic shot of a young man crouched down petting a happy street dog on a sunny sidewalk, both smiling, warm morning light, joyful moment, photorealistic',
   },
   {
     id: 'i07',
-    prompt: 'cARCKHÉtic wide shot of a man and a small brown dog walking together down a tree-lined sidewalk, morning shadows on pavement, warm golden light, photorealistic, vertical composition',
+    prompt: 'cinematic wide shot of a man and a small brown dog walking together down a tree-lined sidewalk, morning shadows on pavement, warm golden light, photorealistic, vertical composition',
   },
   {
     id: 'i08',
-    prompt: 'cARCKHÉtic wide shot of children laughing on swings in a sunlit park, summer morning, warm golden light through leaves, joyful playful atmosphere, photorealistic',
+    prompt: 'cinematic wide shot of children laughing on swings in a sunlit park, summer morning, warm golden light through leaves, joyful playful atmosphere, photorealistic',
   },
   {
     id: 'i09',
-    prompt: 'cARCKHÉtic close-up portrait of a young man laughing freely with eyes closed and pure joy, warm sunlight on his face, vibrant happy emotion, photorealistic',
+    prompt: 'cinematic close-up portrait of a young man laughing freely with eyes closed and pure joy, warm sunlight on his face, vibrant happy emotion, photorealistic',
   },
   {
     id: 'i10',
-    prompt: 'cARCKHÉtic wide shot of a small mixed-breed dog running joyfully across a green grass field in a sunlit park, motion blur, ears flying, pure happiness, photorealistic',
+    prompt: 'cinematic wide shot of a small mixed-breed dog running joyfully across a green grass field in a sunlit park, motion blur, ears flying, pure happiness, photorealistic',
   },
   {
     id: 'i11',
-    prompt: 'cARCKHÉtic wide shot silhouette of a man and a dog sitting together on a park bench at golden hour sunset, warm orange sky, peaceful moment, photorealistic, vertical 9:16',
+    prompt: 'cinematic wide shot silhouette of a man and a dog sitting together on a park bench at golden hour sunset, warm orange sky, peaceful moment, photorealistic, vertical 9:16',
   },
   {
     id: 'i12',
-    prompt: 'cARCKHÉtic interior shot of a cozy living room at evening, warm lamp light, a small dog sleeping peacefully on a soft rug, photorealistic, intimate atmosphere',
+    prompt: 'cinematic interior shot of a cozy living room at evening, warm lamp light, a small dog sleeping peacefully on a soft rug, photorealistic, intimate atmosphere',
   },
 ];
 
