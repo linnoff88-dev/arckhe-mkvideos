@@ -204,7 +204,7 @@ function renderShots(shotList) {
 }
 
 // ── Concat: hard-cuts entre shots do MESMO beat; xfade ENTRE beats ─────────
-function concatCARCKHÉtic(segs) {
+function concatCINEMAtic(segs) {
   // Group by beat
   const byBeat = new Map();
   for (const s of segs) {
@@ -314,7 +314,7 @@ ${events.join('\n')}
   const segs = renderShots(shotList);
   if (segs.length === 0) { console.error('Nenhum segmento renderizado.'); process.exit(1); }
 
-  const concat = concatCARCKHÉtic(segs);
+  const concat = concatCINEMAtic(segs);
   console.log(`[concat] vídeo total: ${concat.duration.toFixed(1)}s`);
 
   // Captions + áudio final
