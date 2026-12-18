@@ -17,8 +17,8 @@ Repo: https://github.com/linnoff88-dev/arckhe-mkvideos · Guia: https://linnoff8
 
 | Se você quer… | Use hoje | No lugar de |
 |---|---|---|
-| Foto ou imagem estática virar filme, com câmera de verdade (parallax 2.5D, grain, LUT) | [pixflow](https://github.com/linnoff88-dev/arckhe-pixflow) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/) | `zoompan` do mkvideos |
-| Imagens prontas + narração virarem filme montado, sem IA de vídeo | [diretor-animacao](https://github.com/linnoff88-dev/arckhe-diretor-animacao) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/) | `gen-*` + `render-*` |
+| Foto ou imagem estática virar filme, com câmera de verdade (parallax 2.5D, grain, LUT) | [pixflow](https://github.com/linnoff88-dev/arckhe-pixflow) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/) | `zoompan` do mkvideos |
+| Imagens prontas + narração virarem filme montado, sem IA de vídeo | [diretor-animacao](https://github.com/linnoff88-dev/arckhe-diretor-animacao) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/) | `gen-*` + `render-*` |
 | Vídeo explicativo 16:9 com o avatar do Nei, ilustrações e legenda | [explicavideos](https://github.com/linnoff88-dev/arckhe-explicavideos) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | DarkStory / institucional |
 | Explicativo 16:9 sem rosto e sem avatar: voz local e prints reais | [video-sem-rosto](https://github.com/linnoff88-dev/arckhe-video-sem-rosto) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | — |
 | Reel viral 9:16 com gatilhos e acabamento de telejornal | [r7ex](https://github.com/linnoff88-dev/arckhe-r7ex) · [guia](https://linnoff88-dev.github.io/arckhe-mkvideos/guia/index.html) | CriaProf-CTA, GERTRAN |
